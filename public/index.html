@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TV Remote</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="welcome">
+    <div class="card">
+
+      <h1>Android TV Remote</h1>
+
+      <button class="primary-btn" onclick="scanTVs()">
+        Scan For TVs
+      </button>
+
+      <div id="devices"></div>
+
+    </div>
+  </div>
+
+  <div id="remote" style="display:none">
+
+    <h2>Remote Control</h2>
+
+    <div class="dpad">
+
+      <button onclick="sendCommand('UP')">▲</button>
+
+      <div>
+        <button onclick="sendCommand('LEFT')">◀</button>
+        <button onclick="sendCommand('OK')">OK</button>
+        <button onclick="sendCommand('RIGHT')">▶</button>
+      </div>
+
+      <button onclick="sendCommand('DOWN')">▼</button>
+
+    </div>
+
+    <div class="controls">
+
+      <button onclick="sendCommand('HOME')">Home</button>
+      <button onclick="sendCommand('BACK')">Back</button>
+      <button onclick="sendCommand('VOLUP')">Vol +</button>
+      <button onclick="sendCommand('VOLDOWN')">Vol -</button>
+      <button onclick="sendCommand('MUTE')">Mute</button>
+
+    </div>
+
+    <p id="status"></p>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

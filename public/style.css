@@ -1,0 +1,96 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #111827;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+#welcome,
+#remote {
+display: flex;
+justify-content: center;
+align-items: center;
+min-height: 100vh;
+}
+
+.card {
+  width: 90%;
+  max-width: 500px;
+  text-align: center;
+  background: #1f2937;
+  padding: 30px;
+  border-radius: 15px;
+}
+
+h1 {
+  margin-bottom: 25px;
+}
+
+.primary-btn {
+  width: 100%;
+  padding: 15px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.primary-btn:hover {
+  background: #1d4ed8;
+}
+
+#devices {
+margin-top: 20px;
+}
+
+#devices button {
+width: 100%;
+margin-top: 10px;
+padding: 14px;
+border: none;
+border-radius: 10px;
+background: #374151;
+color: white;
+cursor: pointer;
+font-size: 15px;
+}
+
+#devices button:hover {
+background: #4b5563;
+}
+
+.dpad {
+  text-align: center;
+}
+
+.dpad button {
+  width: 70px;
+  height: 70px;
+  margin: 5px;
+  border: none;
+  border-radius: 12px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.controls {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.controls button {
+  margin: 5px;
+  padding: 12px 18px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+#status {
+margin-top: 20px;
+text-align: center;
+font-weight: bold;
+}
